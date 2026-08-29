@@ -1,0 +1,48 @@
+# Local datasets and raw inputs
+Task1/
+data/
+datasets/
+PackagingMaterialDifferenceMiningDataset/
+
+# Model weights and exported model files
+checkpoints/
+models/
+weights/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.pb
+*.h5
+*.hdf5
+*.bin
+
+# Large archives and generated bundles
+*.zip
+*.tar
+*.tar.gz
+*.7z
+bundle/
+*_bundle_stage/
+task1_scorer_artifacts/
+
+# Generated training, inference, and preprocessing outputs
+work/
+inference_status/
+runs/*
+!runs/README.md
+*.npz
+*.npy
+*.parquet
+*.pickle
+*.pkl
+
+# Python and local tooling artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
